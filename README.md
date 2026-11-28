@@ -23,6 +23,7 @@ f(1, 3, 4, 5, x=9)            # 1 3 (4, 5) {'x': 9}
 9.
 10.  remaning kaam jld hi start hoga
 
-11.
-12.  
-13.
+11.  aaj hoha 
+12.  Importent Input Restricted  D-Queue
+13.  Important Output Restricted D-Queue  
+14.
