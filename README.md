@@ -26,4 +26,7 @@ f(1, 3, 4, 5, x=9)            # 1 3 (4, 5) {'x': 9}
 11.  aaj hoha 
 12.  Importent Input Restricted  D-Queue
 13.  Important Output Restricted D-Queue  
-14.
+
+   Important 
+   Synergy 2026 is conducted on 5 and 6 Decimber
+   
