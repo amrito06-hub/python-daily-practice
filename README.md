@@ -29,4 +29,9 @@ f(1, 3, 4, 5, x=9)            # 1 3 (4, 5) {'x': 9}
 
    Important 
    Synergy 2026 is conducted on 5 and 6 Decimber
+
+
+   Moment = ( ,U; ,U;2  ,U;3  ,U;4  )
+   Mean  =  ( U1 U2 U3 U4 )
+   SKEWNESS
    
