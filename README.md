@@ -35,3 +35,4 @@ f(1, 3, 4, 5, x=9)            # 1 3 (4, 5) {'x': 9}
    Mean  =  ( U1 U2 U3 U4 )
    SKEWNESS
    
+F T P
