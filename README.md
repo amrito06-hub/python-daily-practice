@@ -27,6 +27,7 @@ f(1, 3, 4, 5, x=9)            # 1 3 (4, 5) {'x': 9}
 12.  Importent Input Restricted  D-Queue
 13.  Important Output Restricted D-Queue  
 
+DBMS 19 12
    Important 
    Synergy 2026 is conducted on 5 and 6 Decimber
 
